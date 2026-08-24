@@ -10,6 +10,10 @@ header:
   <img src="/assets/images/main-profile.jpg" alt="Verónica in the field" style="width: min(100%, 360px); border-radius: 8px;">
 </p>
 
+<p style="text-align: center; margin-top: -0.75rem;">
+  <em>Mt. Glass, California.</em>
+</p>
+
 <p style="text-align: center;">
   Welcome to my website! I'm Verónica, a former physicist and now an enthusiastic geophysicist. During my PhD, I have been working with dense seismic sensors, especially Distributed Acoustic Sensing (DAS), to study a range of problems in solid Earth geophysics. My work takes advantage of the dense spatial resolution provided by fiber-optic cables, and I like to combine computational tools with fieldwork.
 </p>

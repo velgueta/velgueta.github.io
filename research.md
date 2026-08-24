@@ -47,4 +47,4 @@ Future work will focus on hydrothermal and hydrologic processes using high-sensi
 
 ## News
 
-- [Workshop and Field Trip](/news/workshop-fieldtrip/)
+- [Volcano Field Trip Organized by UNR](/news/workshop-fieldtrip/)

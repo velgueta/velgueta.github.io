@@ -1,23 +1,32 @@
 ---
 layout: single
-title: "Workshop and Field Trip"
+title: "Volcano Field Trip Organized by UNR"
 permalink: /news/workshop-fieldtrip/
 ---
 
-This news post is a space to document a workshop and field trip connected to my research on earthquakes, volcanoes, and dense seismic observations.
-
-## Workshop
-
-The workshop brought together ideas from field geology, volcano monitoring, and earthquake seismology. I am using this post to organize the main themes, useful methods, and connections to my ongoing DAS work.
+I joined a volcano field trip organized by UNR, where we explored volcanic landscapes and connected field observations with questions in volcanology, earthquakes, and geophysical monitoring.
 
 ## Field Trip
 
-The field trip connected geophysical observations with the landscape where those signals are produced. Field observations are especially useful for thinking about how volcanic deposits, faults, hydrothermal systems, and seismic networks relate to each other.
+The field trip was a great opportunity to look closely at volcanic deposits, hydrothermal features, and volcanic glass in the field. These observations are useful for thinking about how geological structures and surface processes connect with seismic signals.
+
+<figure>
+  <img src="/assets/images/news/volcano-fieldtrip-hydrothermal.jpg" alt="Hydrothermal landscape visited during the UNR volcano field trip">
+  <figcaption>Hydrothermal features observed during the UNR volcano field trip.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/images/news/volcano-fieldtrip-view.jpg" alt="Volcanic landscape view during the UNR volcano field trip">
+  <figcaption>Volcanic landscape viewed during the field trip.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/images/news/volcano-fieldtrip-glass.jpg" alt="Close-up of volcanic glass from the field trip">
+  <figcaption>Close-up view of volcanic glass and textures in the field.</figcaption>
+</figure>
 
 ## Takeaways
 
 - Field context helps interpret seismic observations.
 - Dense measurements such as DAS can connect small-scale signals with larger volcanic and tectonic processes.
-- Workshops and field trips are a good place to build collaborations and refine research questions.
-
-I will add the location, date, photos, and more specific notes as this page develops.
+- Field trips are a good place to build collaborations and refine research questions.
