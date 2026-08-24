@@ -11,5 +11,9 @@ header:
 </p>
 
 <p style="text-align: center;">
-  Welcome! I study earthquakes in volcanic environments using Distributed Acoustic Sensing (DAS). My research focuses on small earthquakes, source physics, and volcano monitoring.
+  Welcome to my website! I'm Verónica, a former physicist and now an enthusiastic geophysicist. During my PhD, I have been working with dense seismic sensors, especially Distributed Acoustic Sensing (DAS), to study a range of problems in solid Earth geophysics. My work takes advantage of the dense spatial resolution provided by fiber-optic cables, and I like to combine computational tools with fieldwork.
+</p>
+
+<p style="text-align: center;">
+  You can learn more about my work in the Research section. To see what I am currently working on, visit News.
 </p>
