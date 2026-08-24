@@ -31,7 +31,7 @@
         {% endif %}
       </h1>
       {% if page.url == "/" %}
-        <img class="hero-seismic-wave" src="{{ '/assets/images/seismic-wave-header.png' | relative_url }}?v=ps-arrivals" alt="" aria-hidden="true" style="display: block; width: min(82vw, 980px); height: auto; max-height: 130px; object-fit: contain; margin: 1.1rem auto 0; filter: drop-shadow(0 0 14px rgba(107, 225, 235, 0.45));">
+        <img class="hero-seismic-wave" src="{{ '/assets/images/seismic-wave-header.png' | relative_url }}?v=no-ps" alt="" aria-hidden="true" style="display: block; width: min(82vw, 980px); height: auto; max-height: 130px; object-fit: contain; margin: 1.1rem auto 0; filter: drop-shadow(0 0 14px rgba(107, 225, 235, 0.45));">
       {% endif %}
       {% if page.tagline %}
         <p class="page__lead">{{ page.tagline | markdownify | remove: "<p>" | remove: "</p>" }}</p>
