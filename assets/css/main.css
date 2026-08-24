@@ -5142,6 +5142,12 @@ body {
   pointer-events: none;
 }
 
+.layout--home .page__hero--overlay .wrapper::after {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
 .layout--home .page__hero--overlay .page__title {
   position: relative;
   z-index: 1;
