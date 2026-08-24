@@ -38,7 +38,7 @@ I joined a volcano field trip organized by UNR, where we explored volcanic lands
 
 **April 2026**
 
-I participated in a field DAS deployment in Yellowstone, working with fiber-optic sensing in a volcanic and hydrothermal environment.
+I participated in fieldwork in Yellowstone with Will, a University of Washington graduate student, working with fiber-optic sensing in a volcanic and hydrothermal environment.
 
 <div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
   <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">

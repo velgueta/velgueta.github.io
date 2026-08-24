@@ -6,7 +6,7 @@ permalink: /news/yellowstone-das-deployment/
 
 **April 2026**
 
-I participated in a field DAS deployment in Yellowstone, working with fiber-optic sensing in a volcanic and hydrothermal environment.
+I participated in fieldwork in Yellowstone with Will, a University of Washington graduate student, working with fiber-optic sensing in a volcanic and hydrothermal environment.
 
 ## Deployment
 
