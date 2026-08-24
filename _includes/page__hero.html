@@ -30,6 +30,9 @@
           {{ page.title | default: site.title | markdownify | remove: "<p>" | remove: "</p>" }}
         {% endif %}
       </h1>
+      {% if page.url == "/" %}
+        <img class="hero-seismic-wave" src="{{ '/assets/images/seismic-wave-header.png' | relative_url }}" alt="" aria-hidden="true" style="display: block; width: min(82vw, 980px); height: auto; max-height: 130px; object-fit: contain; margin: 1.1rem auto 0; filter: drop-shadow(0 0 14px rgba(107, 225, 235, 0.45));">
+      {% endif %}
       {% if page.tagline %}
         <p class="page__lead">{{ page.tagline | markdownify | remove: "<p>" | remove: "</p>" }}</p>
       {% elsif page.header.show_overlay_excerpt != false and page.excerpt %}
