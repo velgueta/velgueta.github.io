@@ -1,10 +1,10 @@
 ---
 layout: single
 title: "Workshop and Field Trip"
-permalink: /field-notes/workshop-fieldtrip/
+permalink: /news/workshop-fieldtrip/
 ---
 
-This field note is a space to document a workshop and field trip connected to my research on earthquakes, volcanoes, and dense seismic observations.
+This news post is a space to document a workshop and field trip connected to my research on earthquakes, volcanoes, and dense seismic observations.
 
 ## Workshop
 

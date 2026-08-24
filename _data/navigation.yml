@@ -6,8 +6,8 @@ main:
     url: /cv/
   - title: "Research"
     url: /research/
-  - title: "Field Notes"
-    url: /field-notes/workshop-fieldtrip/
+  - title: "News"
+    url: /news/workshop-fieldtrip/
   - title: "GitHub"
     url: https://github.com/velgueta
     target: _blank

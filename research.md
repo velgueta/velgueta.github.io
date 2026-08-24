@@ -45,6 +45,6 @@ Future work will focus on hydrothermal and hydrologic processes using high-sensi
 - Earthquake source parameter estimation (stress drop, corner frequency)
 - DAS data analysis in Python and ObsPy
 
-## Field Notes
+## News
 
-- [Workshop and Field Trip](/field-notes/workshop-fieldtrip/)
+- [Workshop and Field Trip](/news/workshop-fieldtrip/)
