@@ -19,5 +19,5 @@ header:
 </p>
 
 <p style="text-align: center;">
-  You can learn more about my work in the Research section. To see what I am currently working on, visit News.
+  You can learn more about my work in the <a href="/research/">Research</a> section. To see what I am currently working on, visit <a href="/news/">News</a>.
 </p>
