@@ -5118,4 +5118,47 @@ body {
   width: 100%;
 }
 
+/* Homepage hero seismic wave --------------------------------------------- */
+.layout--home .page__hero--overlay {
+  overflow: hidden;
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+}
+
+.layout--home .page__hero--overlay .wrapper {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  padding-block: 2rem 3.5rem;
+}
+
+.layout--home .page__hero--overlay .wrapper::after {
+  content: "";
+  display: block;
+  width: min(82vw, 980px);
+  height: 110px;
+  margin: 1.1rem auto 0;
+  background: url("/assets/images/seismic-wave-header.png") center / contain no-repeat;
+  opacity: 0.92;
+  pointer-events: none;
+}
+
+.layout--home .page__hero--overlay .page__title {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 0;
+}
+
+@media (max-width: 37.5em) {
+  .layout--home .page__hero--overlay {
+    min-height: 220px;
+  }
+
+  .layout--home .page__hero--overlay .wrapper::after {
+    height: 78px;
+    width: 88vw;
+  }
+}
+
 /*# sourceMappingURL=main.css.map */
