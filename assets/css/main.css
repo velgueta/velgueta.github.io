@@ -5133,14 +5133,12 @@ body {
   padding-block: 2rem 3.5rem;
 }
 
-.layout--home .page__hero--overlay .wrapper::after {
-  content: "";
+.layout--home .hero-seismic-wave {
   display: block;
   width: min(82vw, 980px);
-  height: 110px;
+  height: auto;
+  max-height: 130px;
   margin: 1.1rem auto 0;
-  background: url("/assets/images/seismic-wave-header.png") center / contain no-repeat;
-  opacity: 0.92;
   pointer-events: none;
 }
 
@@ -5155,8 +5153,8 @@ body {
     min-height: 220px;
   }
 
-  .layout--home .page__hero--overlay .wrapper::after {
-    height: 78px;
+  .layout--home .hero-seismic-wave {
+    max-height: 92px;
     width: 88vw;
   }
 }
