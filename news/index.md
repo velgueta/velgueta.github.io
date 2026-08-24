@@ -74,11 +74,31 @@ I participated in fieldwork in Yellowstone with Will, a University of Washington
 
 **January 2026**
 
-Fieldwork in Cordón Caulle focused on connecting volcanic deposits, field observations, and fiber-optic sensing with questions in volcano seismology.
+Fieldwork in Cordón Caulle focused on connecting volcanic deposits, field observations, and fiber-optic sensing with questions in volcano seismology. We will use ambient-noise imaging to reveal details of the volcanic plumbing system.
 
 <div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
-  <figure style="min-width: 260px; flex: 0 0 420px; margin: 0;">
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
     <img src="/assets/images/news/cordon-caulle-aerial.jpg" alt="Aerial view of the Cordón Caulle volcanic area" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/cordon-caulle-fiber-line.jpg" alt="Fiber line on the ground during Cordón Caulle fieldwork" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/cordon-caulle-das-instrument.jpg" alt="DAS instrument during Cordón Caulle fieldwork" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/cordon-caulle-steam-field.jpg" alt="Steaming volcanic field at Cordón Caulle" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/cordon-caulle-steaming-ground.jpg" alt="Field team walking across steaming ground at Cordón Caulle" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/cordon-caulle-fieldwork-team.jpg" alt="Fieldwork at Cordón Caulle with volcanic steam in the background" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>
 </div>
 
