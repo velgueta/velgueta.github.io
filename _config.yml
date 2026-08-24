@@ -9,13 +9,13 @@ description    : "PhD student studying volcanic earthquakes using Distributed Ac
 url            : "https://velgueta.github.io"
 baseurl        : ""
 repository     : "velgueta/velgueta.github.io"
-logo           : "/assets/images/profilepicture.JPG"
+logo           : "/assets/images/main-profile.jpg"
 masthead_title : " "
 teaser         : "/assets/images/banner.png"
 
 author:
   name   : "Verónica Gaete-Elgueta"
-  avatar : "/assets/images/profilepicture.JPG"
+  avatar : "/assets/images/main-profile.jpg"
   bio    : "PhD student in Earth & Space Sciences at the University of Washington"
   github : "velgueta"
 
