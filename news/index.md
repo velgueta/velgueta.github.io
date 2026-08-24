@@ -32,29 +32,43 @@ I joined a volcano field trip organized by UNR, where we explored volcanic lands
 
 [Read more](/news/workshop-fieldtrip/)
 
-### January
+### April
 
 #### [Field DAS Deployment in Yellowstone](/news/yellowstone-das-deployment/)
 
-**January 2026**
+**April 2026**
 
 I participated in a field DAS deployment in Yellowstone, working with fiber-optic sensing in a volcanic and hydrothermal environment.
 
 <div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
-  <figure style="min-width: 220px; flex: 1; margin: 0;">
-    <img src="/assets/images/news/yellowstone-das-landscape.jpg" alt="Hydrothermal landscape in Yellowstone during the DAS deployment" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/yellowstone-snowy-river.jpg" alt="Snowy river landscape in Yellowstone" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>
 
-  <figure style="min-width: 220px; flex: 1; margin: 0;">
-    <img src="/assets/images/news/yellowstone-das-cable.jpg" alt="Fiber-optic cable line during the Yellowstone DAS deployment" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/yellowstone-das-rack.jpg" alt="DAS instrumentation rack during the Yellowstone deployment" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>
 
-  <figure style="min-width: 220px; flex: 1; margin: 0;">
-    <img src="/assets/images/news/yellowstone-das-equipment.jpg" alt="DAS equipment during the Yellowstone field deployment" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/yellowstone-bison.jpg" alt="Bison in Yellowstone during the April field deployment" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/yellowstone-hot-spring.jpg" alt="Hot spring landscape in Yellowstone" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/yellowstone-canyon.jpg" alt="Yellowstone canyon landscape with snow" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/yellowstone-das-record.jpg" alt="DAS data record from the Yellowstone deployment" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>
 </div>
 
 [Read more](/news/yellowstone-das-deployment/)
+
+### January
 
 #### [Fieldwork in Cordón Caulle](/news/cordon-caulle-fieldwork/)
 
@@ -63,16 +77,8 @@ I participated in a field DAS deployment in Yellowstone, working with fiber-opti
 Fieldwork in Cordón Caulle focused on connecting volcanic deposits, field observations, and fiber-optic sensing with questions in volcano seismology.
 
 <div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
-  <figure style="min-width: 220px; flex: 1; margin: 0;">
+  <figure style="min-width: 260px; flex: 0 0 420px; margin: 0;">
     <img src="/assets/images/news/cordon-caulle-aerial.jpg" alt="Aerial view of the Cordón Caulle volcanic area" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
-  </figure>
-
-  <figure style="min-width: 220px; flex: 1; margin: 0;">
-    <img src="/assets/images/news/cordon-caulle-route.jpg" alt="Cordón Caulle field route and fiber layout" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
-  </figure>
-
-  <figure style="min-width: 220px; flex: 1; margin: 0;">
-    <img src="/assets/images/news/cordon-caulle-map.jpg" alt="Map of the Cordón Caulle volcanic area" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>
 </div>
 

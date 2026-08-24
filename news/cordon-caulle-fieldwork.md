@@ -13,19 +13,9 @@ Fieldwork in Cordón Caulle focused on connecting volcanic deposits, field obser
 Cordón Caulle is a volcanic environment where field observations are essential for understanding the landscape, the deposits, and the geometry of possible sensing deployments. This work connects my interest in DAS with volcano monitoring and earthquake detection.
 
 <div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
-  <figure style="min-width: 260px; flex: 1; margin: 0;">
+  <figure style="min-width: 260px; flex: 0 0 420px; margin: 0;">
     <img src="/assets/images/news/cordon-caulle-aerial.jpg" alt="Aerial view of the Cordón Caulle volcanic area" style="width: 100%; height: 220px; object-fit: cover; border-radius: 6px;">
     <figcaption>Aerial view of the Cordón Caulle volcanic area.</figcaption>
-  </figure>
-
-  <figure style="min-width: 260px; flex: 1; margin: 0;">
-    <img src="/assets/images/news/cordon-caulle-route.jpg" alt="Cordón Caulle field route and fiber layout" style="width: 100%; height: 220px; object-fit: cover; border-radius: 6px;">
-    <figcaption>Field route and fiber layout context.</figcaption>
-  </figure>
-
-  <figure style="min-width: 260px; flex: 1; margin: 0;">
-    <img src="/assets/images/news/cordon-caulle-map.jpg" alt="Map of the Cordón Caulle volcanic area" style="width: 100%; height: 220px; object-fit: cover; border-radius: 6px;">
-    <figcaption>Map context for the Cordón Caulle volcanic area.</figcaption>
   </figure>
 </div>
 
