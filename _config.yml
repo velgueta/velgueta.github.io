@@ -17,6 +17,10 @@ author:
   name   : "Verónica Gaete-Elgueta"
   avatar : "/assets/images/profilepicture.JPG"
   bio    : "PhD student in Earth & Space Sciences at the University of Washington"
+  github : "velgueta"
+
+atom_feed:
+  hide: true
 
 
 repository: "velgueta/velgueta.github.io"
@@ -26,3 +30,11 @@ plugins:
 
 breadcrumbs: true
 words_per_minute: 200
+
+nav:
+  - title: "Home"
+    url: /
+  - title: "CV"
+    url: /cv/
+  - title: "Research"
+    url: /research/
