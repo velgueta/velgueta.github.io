@@ -7,3 +7,24 @@ search: false
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+/* Wider site layout ------------------------------------------------------- */
+
+#main,
+.masthead__inner-wrap,
+.page__footer footer {
+  max-width: min(92vw, 1480px);
+}
+
+@media (min-width: 64em) {
+  .page,
+  .archive {
+    float: none;
+    width: 100%;
+    padding-inline-end: 0;
+  }
+}
+
+.page__content > div[style*="display: flex"] {
+  width: 100%;
+}
