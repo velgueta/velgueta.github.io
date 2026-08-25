@@ -26,6 +26,8 @@ I apply DAS and traditional seismic observations to volcanic environments, focus
 
 We deployed DAS along a dark fiber route on the southern flank of Mount Rainier. I am working on detecting microearthquakes using template matching and validating detections with local seismic networks.
 
+A manuscript from this project is currently under review in *Seismica*. A preprint is available through [ESS Open Archive](https://doi.org/10.22541/essoar.15005272/v1).
+
 ### Cook Inlet, Alaska - Offshore Earthquake Source Studies
 
 **2024**
