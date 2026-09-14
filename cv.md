@@ -10,7 +10,7 @@ You can download my full CV [here](/assets/cv/veronica_gaete_cv_v6.pdf).
 
 - Ph.D student in Earth & Space Sciences, University of Washington
 - M.Sc. in physics, Universidad de Chile
-- B.Sc. in Science, Pontificia Universidad Católica de Valparaíso
+- Bachelor of Science, mention in Physics, Pontificia Universidad Católica de Valparaíso
 
 ### Research Interests
 
