@@ -14,7 +14,21 @@ Updates about fieldwork, workshops, and ongoing projects.
 
 **September 2026**
 
-I completed fieldwork in northern Chile near Iquique, installing a DAS array in Puerto Patache and two temporary seismic stations to support high-resolution observations of shallow seismicity in a subduction-zone setting. The deployment will help build earthquake catalogs, map active faults, and study tectonic earthquake processes using distributed fiber-optic sensing.
+I completed fieldwork in northern Chile near Iquique with researcher Bertran Potin and Ph.D. student Bastian Valdes, in collaboration with Brad Lipovsky, Juan Baez, and host professor Sergio Ruiz. During the deployment, we installed a DAS array in Puerto Patache and two temporary seismic stations to support high-resolution observations of shallow seismicity in a subduction-zone setting.
+
+<div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/northern-chile-seismic-station.jpeg" alt="Temporary seismic station installed during northern Chile fieldwork" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/northern-chile-das-installation.jpeg" alt="DAS installation work in northern Chile" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+
+  <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
+    <img src="/assets/images/news/northern-chile-office.jpeg" alt="Fieldwork planning and coordination during the northern Chile deployment" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
+  </figure>
+</div>
 
 [Read more](/news/northern-chile-fieldwork/)
 
