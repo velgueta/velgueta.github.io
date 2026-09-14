@@ -19,5 +19,9 @@ header:
 </p>
 
 <p style="text-align: center;">
+  You can reach me at <a href="mailto:velgueta@uw.edu">velgueta@uw.edu</a>, and you can find my publications on <a href="https://scholar.google.com/scholar?q=%22Veronica+Gaete-Elgueta%22" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+</p>
+
+<p style="text-align: center;">
   You can learn more about my work in the <a href="/research/">Research</a> section. To see what I am currently working on, visit <a href="/news/">News</a>.
 </p>
