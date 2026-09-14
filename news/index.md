@@ -8,6 +8,16 @@ Updates about fieldwork, workshops, and ongoing projects.
 
 ## 2026
 
+### September
+
+#### [Northern Chile Fieldwork](/news/northern-chile-fieldwork/)
+
+**September 2026**
+
+I completed fieldwork in northern Chile near Iquique, installing a DAS array in Puerto Patache and two temporary seismic stations to support high-resolution observations of shallow seismicity in a subduction-zone setting. The deployment will help build earthquake catalogs, map active faults, and study tectonic earthquake processes using distributed fiber-optic sensing.
+
+[Read more](/news/northern-chile-fieldwork/)
+
 ### August
 
 #### [Volcano Field Trip Organized by UNR](/news/workshop-fieldtrip/)
