@@ -242,6 +242,40 @@ body {
   height: clamp(320px, 38vw, 540px) !important;
 }
 
+/* Keep every field photo uncropped and let their natural shapes lead. */
+.news-gallery,
+.news-gallery--preview,
+.news-gallery--three {
+  display: block;
+  column-count: 3;
+  column-gap: clamp(0.8rem, 1.5vw, 1.4rem);
+}
+
+.news-gallery figure,
+.news-gallery figure:first-child,
+.news-gallery figure:nth-child(2),
+.news-gallery figure:nth-child(3),
+.news-gallery figure:nth-child(6):last-child {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 clamp(1rem, 1.8vw, 1.7rem) !important;
+  break-inside: avoid;
+}
+
+.news-gallery img,
+.news-gallery figure:first-child img,
+.news-gallery figure:nth-child(2) img,
+.news-gallery figure:nth-child(6):last-child img,
+.news-gallery--preview img,
+.news-gallery--preview figure:first-child img,
+.news-gallery--three img {
+  width: 100%;
+  height: auto !important;
+  max-height: none;
+  aspect-ratio: auto !important;
+  object-fit: contain;
+}
+
 @media (max-width: 64em) {
   body {
     font-size: 17px;
@@ -258,6 +292,12 @@ body {
 
   .home-intro__copy h2 {
     max-width: 15ch;
+  }
+
+  .news-gallery,
+  .news-gallery--preview,
+  .news-gallery--three {
+    column-count: 2;
   }
 }
 
@@ -297,8 +337,14 @@ body {
   .news-gallery--three figure:nth-child(2) img,
   .news-gallery figure:nth-child(6):last-child img {
     height: auto !important;
-    max-height: 76vh;
-    aspect-ratio: 4 / 3;
+    max-height: none;
+    aspect-ratio: auto;
+  }
+
+  .news-gallery,
+  .news-gallery--preview,
+  .news-gallery--three {
+    column-count: 1;
   }
 }
 
@@ -319,16 +365,21 @@ body {
 }
 
 .layout--home .page__hero--overlay .page__title {
-  font-size: clamp(3.2rem, 8vw, 7.5rem);
-  line-height: 0.9;
+  font-size: clamp(2.6rem, 6vw, 5.6rem);
+  line-height: 0.95;
+}
+
+.layout--home .hero-name-last {
+  white-space: nowrap;
 }
 
 .layout--home .hero-seismic-wave {
   display: block;
-  width: min(82vw, 980px);
+  width: min(84vw, 1080px);
   height: auto;
-  max-height: 130px;
-  margin: 1.1rem auto 0;
+  max-height: 220px;
+  margin: -1rem auto -2.5rem;
+  object-fit: contain;
   pointer-events: none;
 }
 
@@ -350,7 +401,8 @@ body {
   }
 
   .layout--home .hero-seismic-wave {
-    max-height: 92px;
-    width: 88vw;
+    max-height: 140px;
+    width: 92vw;
+    margin: -0.5rem auto -1.5rem;
   }
 }
