@@ -5463,4 +5463,95 @@ body {
   }
 }
 
+/* Uncropped field-photo layout */
+.news-gallery,
+.news-gallery--preview,
+.news-gallery--three {
+  display: block;
+  column-count: 3;
+  column-gap: clamp(0.8rem, 1.5vw, 1.4rem);
+}
+
+.news-gallery figure,
+.news-gallery figure:first-child,
+.news-gallery figure:nth-child(2),
+.news-gallery figure:nth-child(3),
+.news-gallery figure:nth-child(6):last-child {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 clamp(1rem, 1.8vw, 1.7rem) !important;
+  break-inside: avoid;
+}
+
+.news-gallery img,
+.news-gallery figure:first-child img,
+.news-gallery figure:nth-child(2) img,
+.news-gallery figure:nth-child(6):last-child img,
+.news-gallery--preview img,
+.news-gallery--preview figure:first-child img,
+.news-gallery--three img {
+  width: 100%;
+  height: auto !important;
+  max-height: none;
+  aspect-ratio: auto !important;
+  object-fit: contain;
+}
+
+.layout--home .page__hero--overlay .page__title {
+  font-size: clamp(2.6rem, 6vw, 5.6rem);
+  line-height: 0.95;
+}
+
+.layout--home .hero-name-last {
+  white-space: nowrap;
+}
+
+.layout--home .hero-seismic-wave {
+  display: block;
+  width: min(84vw, 1080px);
+  height: auto;
+  max-height: 220px;
+  margin: -1rem auto -2.5rem;
+  object-fit: contain;
+  pointer-events: none;
+  filter: none;
+}
+
+@media (max-width: 64em) {
+  .news-gallery,
+  .news-gallery--preview,
+  .news-gallery--three {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 48em) {
+  .news-gallery,
+  .news-gallery--preview,
+  .news-gallery--three {
+    column-count: 1;
+  }
+
+  .news-gallery img,
+  .news-gallery figure:first-child img,
+  .news-gallery--preview img,
+  .news-gallery--preview figure:first-child img,
+  .news-gallery--three img,
+  .news-gallery--three figure:first-child img,
+  .news-gallery--three figure:nth-child(2) img,
+  .news-gallery figure:nth-child(6):last-child img {
+    height: auto !important;
+    max-height: none;
+    aspect-ratio: auto !important;
+  }
+}
+
+@media (max-width: 37.5em) {
+  .layout--home .hero-seismic-wave {
+    max-height: 140px;
+    width: 92vw;
+    margin: -0.5rem auto -1.5rem;
+  }
+}
+
 /*# sourceMappingURL=main.css.map */
