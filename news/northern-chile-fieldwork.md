@@ -12,7 +12,7 @@ I completed fieldwork in northern Chile near Iquique with researcher Bertran Pot
 
 This deployment is part of my work on tectonic earthquakes and distributed fiber-optic sensing. The new observations will help build earthquake catalogs, map active faults, and study earthquake processes using dense seismic measurements from DAS alongside conventional seismic stations.
 
-<div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
+<div class="news-gallery news-gallery--three">
   <figure style="min-width: 260px; flex: 0 0 320px; margin: 0;">
     <img src="/assets/images/news/northern-chile-seismic-station.jpeg" alt="Temporary seismic station installed during northern Chile fieldwork" style="width: 100%; height: 220px; object-fit: cover; border-radius: 6px;">
     <figcaption>Temporary seismic station deployment in northern Chile.</figcaption>

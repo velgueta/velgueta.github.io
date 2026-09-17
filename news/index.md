@@ -16,7 +16,7 @@ Updates about fieldwork, workshops, and ongoing projects.
 
 I completed fieldwork in northern Chile near Iquique with researcher Bertran Potin and Ph.D. student Bastian Valdes, in collaboration with Brad Lipovsky, Juan Baez, and host professor Sergio Ruiz. During the deployment, we installed a DAS array in Puerto Patache and two temporary seismic stations to support high-resolution observations of shallow seismicity in a subduction-zone setting.
 
-<div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
+<div class="news-gallery news-gallery--preview news-gallery--three">
   <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
     <img src="/assets/images/news/northern-chile-seismic-station.jpeg" alt="Temporary seismic station installed during northern Chile fieldwork" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>
@@ -40,7 +40,7 @@ I completed fieldwork in northern Chile near Iquique with researcher Bertran Pot
 
 I joined a volcano field trip organized by UNR, where we explored volcanic landscapes and connected field observations with questions in volcanology, earthquakes, and geophysical monitoring.
 
-<div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
+<div class="news-gallery news-gallery--preview news-gallery--three">
   <figure style="min-width: 220px; flex: 1; margin: 0;">
     <img src="/assets/images/news/volcano-fieldtrip-hydrothermal.jpg" alt="Hydrothermal landscape visited during the UNR volcano field trip" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>
@@ -64,7 +64,7 @@ I joined a volcano field trip organized by UNR, where we explored volcanic lands
 
 I participated in fieldwork in Yellowstone with Will, a University of Washington graduate student, working with fiber-optic sensing in a volcanic and hydrothermal environment.
 
-<div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
+<div class="news-gallery news-gallery--preview">
   <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
     <img src="/assets/images/news/yellowstone-snowy-river.jpg" alt="Snowy river landscape in Yellowstone" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>
@@ -100,7 +100,7 @@ I participated in fieldwork in Yellowstone with Will, a University of Washington
 
 Fieldwork in Cordón Caulle focused on connecting volcanic deposits, field observations, and fiber-optic sensing with questions in volcano seismology. We will use ambient-noise imaging to reveal details of the volcanic plumbing system.
 
-<div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
+<div class="news-gallery news-gallery--preview">
   <figure style="min-width: 220px; flex: 0 0 260px; margin: 0;">
     <img src="/assets/images/news/cordon-caulle-aerial.jpg" alt="Aerial view of the Cordón Caulle volcanic area" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px;">
   </figure>

@@ -12,7 +12,7 @@ I participated in fieldwork in Yellowstone with Will, a University of Washington
 
 The deployment connected field logistics, fiber-optic cable handling, DAS instrumentation, and volcano seismology. Yellowstone is a powerful place to think about how dense seismic sensing can help observe volcanic and hydrothermal systems.
 
-<div style="display: flex; gap: 1rem; overflow-x: auto; align-items: flex-start; margin: 1.5rem 0;">
+<div class="news-gallery">
   <figure style="min-width: 260px; flex: 0 0 320px; margin: 0;">
     <img src="/assets/images/news/yellowstone-snowy-river.jpg" alt="Snowy river landscape in Yellowstone" style="width: 100%; height: 220px; object-fit: cover; border-radius: 6px;">
     <figcaption>Snowy Yellowstone landscape during the April deployment.</figcaption>
