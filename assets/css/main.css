@@ -5554,4 +5554,31 @@ body {
   }
 }
 
+.news-data-figure {
+  display: block;
+  width: 100%;
+  max-width: 1400px;
+  margin: 2.5rem 0 4rem;
+}
+
+.news-data-figure img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 2px;
+}
+
+.news-data-figure figcaption {
+  margin-top: 0.7rem;
+  color: #5e6872;
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.news-data-figure--preview {
+  margin: 2rem 0 2.5rem;
+}
+
 /*# sourceMappingURL=main.css.map */
