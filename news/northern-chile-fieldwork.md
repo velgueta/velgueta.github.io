@@ -29,6 +29,15 @@ This deployment is part of my work on tectonic earthquakes and distributed fiber
   </figure>
 </div>
 
+## First Observations
+
+The Patache DAS array recorded an Mw 4.6 earthquake on 13 September 2026. The figure below shows the seismic wavefield along 30 km of fiber-optic cable, together with the P- and S-wave picks.
+
+<figure class="news-data-figure">
+  <img src="/assets/images/news/patache-das-mw46-p-s-picks.png" alt="Patache DAS record of an Mw 4.6 earthquake with P- and S-wave picks along the fiber-optic cable">
+  <figcaption>DAS record of the 13 September 2026 Mw 4.6 Patache earthquake, showing P- and S-wave picks along 30 km of fiber-optic cable.</figcaption>
+</figure>
+
 ## Takeaways
 
 - DAS can provide dense spatial observations of shallow seismicity in tectonically active regions.

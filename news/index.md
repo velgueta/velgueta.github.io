@@ -30,6 +30,11 @@ I completed fieldwork in northern Chile near Iquique with researcher Bertran Pot
   </figure>
 </div>
 
+<figure class="news-data-figure news-data-figure--preview">
+  <img src="/assets/images/news/patache-das-mw46-p-s-picks.png" alt="Patache DAS record of an Mw 4.6 earthquake with P- and S-wave picks along the fiber-optic cable">
+  <figcaption>DAS record of the 13 September 2026 Mw 4.6 Patache earthquake, with P- and S-wave picks.</figcaption>
+</figure>
+
 [Read more](/news/northern-chile-fieldwork/)
 
 ### August
