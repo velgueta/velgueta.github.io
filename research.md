@@ -40,6 +40,24 @@ Using subsea DAS data, I analyze offshore earthquakes to estimate source paramet
 
 We deployed DAS in the Cordón Caulle hydrothermal system, where shallow magmatic and hydrothermal processes shape the volcanic landscape. I am using ambient-noise imaging to characterize the subsurface and investigate the structure of the volcanic plumbing system.
 
+### Northern Chile (Patache) - DAS on an Industrial Fiber
+
+**2026**
+
+We recorded DAS along a ~68 km fiber that runs inland from the coast at Patache, across the Coastal Cordillera of northern Chile. I am using regional earthquakes to study how the seismic wavefield is scattered and amplified along the cable, and how these features relate to mapped faults and shallow geology.
+
+<div class="atlas-embed">
+  <iframe src="/assets/atlas/patache/" title="Patache Seismic Atlas: interactive 3D view of September 2026 seismicity, the DAS fiber, relief, Slab2 and mapped faults" loading="lazy" allowfullscreen></iframe>
+</div>
+<p class="atlas-caption">Interactive atlas of September 2026 seismicity around the fiber. Drag to rotate the 3D view, draw a cross-section on the map, and click an earthquake for its catalog entry. <a href="/assets/atlas/patache/" target="_blank" rel="noopener">Open full screen &#8599;</a></p>
+
+<style>
+  .atlas-embed { position: relative; width: 100%; height: 760px; margin: 1em 0 .4em; border-radius: 10px; overflow: hidden; border: 1px solid #1f2c38; background: #0a1016; }
+  .atlas-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .atlas-caption { font-size: .8em; color: #6b7785; margin-bottom: 2em; }
+  @media (max-width: 820px) { .atlas-embed { height: 1100px; } }
+</style>
+
 ## Methods
 
 - Template matching and cross-correlation
