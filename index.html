@@ -15,6 +15,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';</script>
     <link rel="stylesheet" href="/assets/css/main.css?v=ps-clean">
+    <link rel="stylesheet" href="/assets/css/home.css?v=fibers1">
     <link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
   </head>
@@ -50,10 +51,11 @@
   </div>
 </div>
     <div class="initial-content">
-      <div class="page__hero--overlay" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/assets/images/banner.png');">
+      <div class="page__hero--overlay hero--fibers">
+  <canvas class="hero-fibers" aria-hidden="true"></canvas>
   <div class="wrapper">
     <h1 id="page-title" class="page__title" itemprop="headline"><span class="hero-name-first">Verónica</span> <span class="hero-name-last">Gaete-Elgueta</span></h1>
-    <img class="hero-seismic-wave" src="/assets/images/seismic-wave-header-simple.png?v=single-wave" alt="" aria-hidden="true" />
+    <p class="hero-tagline">Turning fiber-optic cables into <span>dense seismic arrays</span> to study earthquakes and volcanoes.</p>
   </div>
 </div>
 <div id="main" role="main">
@@ -71,6 +73,27 @@
         <p class="home-intro__links"><a href="/research/">Explore my research</a><a href="/news/">See recent news</a></p>
       </div>
     </section>
+    <section class="home-cards" aria-labelledby="home-cards-title">
+      <h2 class="home-cards__title" id="home-cards-title">What I work on</h2>
+      <a class="home-card" href="/research/earthquakes/">
+        <svg viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 23 H110 L118 15 L126 33 L134 6 L142 40 L150 12 L158 32 L166 18 L174 27 L182 21 L190 25 H300" fill="none" stroke="#ffc857" stroke-width="2" stroke-linejoin="round"/></svg>
+        <h3>Earthquakes</h3>
+        <p>Source properties and rupture directivity of small and moderate earthquakes from dense DAS observations.</p>
+        <span class="more">Earthquake research</span>
+      </a>
+      <a class="home-card" href="/research/volcanoes/">
+        <svg viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"><path d="M60 44 L128 8 Q150 2 172 8 L240 44" fill="none" stroke="#ff8f4f" stroke-width="2" stroke-linejoin="round"/><path d="M0 44 H300" stroke="#3ee6ff" stroke-width="1.5" stroke-dasharray="2 5"/></svg>
+        <h3>Volcanoes</h3>
+        <p>Microearthquake detection, monitoring and ambient-noise imaging of volcanic and hydrothermal plumbing systems.</p>
+        <span class="more">Volcano research</span>
+      </a>
+      <a class="home-card" href="/assets/atlas/patache/">
+        <svg viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C60 30 70 14 120 18 S200 34 300 22" fill="none" stroke="#3ee6ff" stroke-width="2"/><circle cx="70" cy="40" r="3" fill="#ffc857"/><circle cx="150" cy="10" r="4" fill="#f2546e"/><circle cx="230" cy="38" r="2.5" fill="#b8409f"/><circle cx="260" cy="12" r="3" fill="#ff8f4f"/></svg>
+        <h3>Patache seismic atlas</h3>
+        <p>An interactive 3D view of northern Chile seismicity around a DAS fiber near Patache.</p>
+        <span class="more">Open the atlas</span>
+      </a>
+    </section>
   </div>
 </div>
     </div>
@@ -80,5 +103,6 @@
       </footer>
     </div>
     <script src="/assets/js/main.min.js"></script>
+    <script src="/assets/js/hero-fibers.js?v=fibers1"></script>
   </body>
 </html>
